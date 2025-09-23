@@ -1,0 +1,621 @@
+:root {
+    --primary: #0066cc;
+    --primary-dark: #004d99;
+    --secondary: #00aaff;
+    --light: #f0f8ff;
+    --dark: #333;
+    --success: #28a745;
+    --warning: #ffc107;
+    --danger: #dc3545;
+    --gray: #6c757d;
+    --light-gray: #e9ecef;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: white;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.logo-icon {
+    font-size: 1.8rem;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover, nav a.active {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1519996529937-47d6c1f4c15b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+    color: white;
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--secondary);
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #0099e6;
+}
+
+/* Features */
+.features {
+    padding: 4rem 0;
+    background-color: white;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: var(--primary);
+}
+
+.section-title h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.feature-card {
+    background-color: var(--light);
+    border-radius: 8px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-icon {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.feature-card h3 {
+    margin-bottom: 1rem;
+    color: var(--primary-dark);
+}
+
+/* App Preview */
+.app-preview {
+    padding: 4rem 0;
+    background-color: var(--light);
+}
+
+.preview-content {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+.preview-image {
+    flex: 1;
+    text-align: center;
+}
+
+.preview-image img {
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.preview-text {
+    flex: 1;
+}
+
+.preview-text h2 {
+    margin-bottom: 1.5rem;
+    color: var(--primary);
+}
+
+.app-features {
+    list-style: none;
+}
+
+.app-features li {
+    margin-bottom: 1rem;
+    padding-left: 2rem;
+    position: relative;
+}
+
+.app-features li:before {
+    content: "✓";
+    color: var(--success);
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+}
+
+/* Real-time Info */
+.real-time-info {
+    padding: 4rem 0;
+    background-color: white;
+}
+
+.info-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.info-card {
+    background-color: var(--light);
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.info-card h3 {
+    color: var(--primary);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.status {
+    display: inline-block;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.status.available {
+    background-color: #e6f7ee;
+    color: var(--success);
+}
+
+.status.unavailable {
+    background-color: #fde9e9;
+    color: var(--danger);
+}
+
+/* Download */
+.download {
+    padding: 4rem 0;
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: white;
+    text-align: center;
+}
+
+.download-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.download-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.download-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: white;
+    color: var(--primary);
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: transform 0.3s;
+}
+
+.download-btn:hover {
+    transform: translateY(-3px);
+}
+
+/* Footer */
+footer {
+    background-color: var(--dark);
+    color: white;
+    padding: 3rem 0 1rem;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-section h3 {
+    margin-bottom: 1rem;
+    color: var(--secondary);
+}
+
+.footer-section p, .footer-section a {
+    margin-bottom: 0.5rem;
+    color: #ccc;
+}
+
+.footer-section a {
+    display: block;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-section a:hover {
+    color: white;
+}
+
+.social-links {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    transition: background-color 0.3s;
+}
+
+.social-links a:hover {
+    background-color: var(--secondary);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Accessibility Tools */
+.accessibility-tools {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 1000;
+}
+
+.accessibility-btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: var(--primary);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 1.2rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    border: none;
+    transition: background-color 0.3s;
+}
+
+.accessibility-btn:hover {
+    background-color: var(--primary-dark);
+}
+
+/* ------------------ Modo Alto Contraste ------------------ */
+body.high-contrast {
+    background-color: #000 !important;
+    color: #fff !important;
+    font-size: 16px;
+}
+
+/* Textos principais */
+body.high-contrast h1,
+body.high-contrast h2,
+body.high-contrast h3,
+body.high-contrast p,
+body.high-contrast a {
+    color: #ff0 !important;
+}
+
+/* Header */
+body.high-contrast header {
+    background: #000 !important;
+    color: #ff0 !important;
+    border-bottom: 2px solid #ff0;
+}
+
+body.high-contrast .logo h1,
+body.high-contrast nav a,
+body.high-contrast .logo-icon {
+    color: #ff0 !important;
+}
+
+body.high-contrast nav a:hover,
+body.high-contrast nav a.active {
+    background-color: #ff0 !important;
+    color: #000 !important;
+}
+
+/* Seções gerais */
+body.high-contrast section {
+    background-color: #000 !important;
+    border-top: 1px solid #444;
+    border-bottom: 1px solid #444;
+    padding: 2rem 0;
+}
+
+/* Títulos das seções */
+body.high-contrast h2,
+body.high-contrast h3 {
+    color: #ff0 !important;
+}
+
+/* Texto comum */
+body.high-contrast p,
+body.high-contrast li {
+    color: #fff !important;
+}
+
+/* Cards */
+body.high-contrast .feature-card,
+body.high-contrast .info-card {
+    background-color: #111 !important;
+    border: 2px solid #ff0 !important;
+    color: #fff !important;
+}
+
+/* Listas */
+body.high-contrast .app-features li {
+    background-color: #000 !important;
+    color: #ff0 !important;
+    padding: 12px 12px 12px 40px;
+    margin-bottom: 15px;
+    border-left: 4px solid #ff0 !important;
+}
+
+body.high-contrast .app-features li:before {
+    color: #0f0 !important;
+    left: 15px;
+    font-size: 1.2rem;
+}
+
+/* Exceção: lista de App Preview */
+body.high-contrast .preview-text .app-features li {
+    background-color: transparent !important;
+    border-left: none !important;
+    color: #ff0 !important;
+}
+
+body.high-contrast .preview-text .app-features li:before {
+    color: #0f0 !important;
+    left: 0 !important;
+}
+
+/* Status */
+body.high-contrast .status.available {
+    background-color: #000 !important;
+    color: #0f0 !important;
+    border: 1px solid #0f0 !important;
+}
+
+body.high-contrast .status.unavailable {
+    background-color: #000 !important;
+    color: #f00 !important;
+    border: 1px solid #f00 !important;
+}
+
+/* Botões: HERO E DOWNLOAD */
+body.high-contrast .btn,
+body.high-contrast .download-btn {
+    background-color: #000 !important; /* fundo preto */
+    color: #ff0 !important;           /* texto amarelo */
+    border: 2px solid #ff0 !important;
+}
+
+body.high-contrast .btn:hover,
+body.high-contrast .download-btn:hover {
+    background-color: #ff0 !important; /* fundo amarelo */
+    color: #000 !important;            /* texto preto */
+}
+
+/* Seção Download */
+body.high-contrast .download {
+    background: #000 !important;
+    background-image: none !important;
+    color: #ff0 !important;
+    text-align: center;
+}
+
+body.high-contrast .download * {
+    background: none !important;
+    color: #ff0 !important;
+}
+
+body.high-contrast .download h2,
+body.high-contrast .download p {
+    color: #ff0 !important;
+}
+
+body.high-contrast .feature-icon {
+    color: #ff0 !important; /* amarelo ou outra cor de contraste */
+}
+
+/* Imagens em modo alto contraste */
+body.high-contrast .preview-image img {
+    border: 3px solid #ff0 !important; /* borda amarela */
+}
+
+body.high-contrast .preview-text .app-features li {
+    color: #fff !important; /* branco */
+}
+
+body.high-contrast .preview-text .app-features li:before {
+    color: #ff0 !important; /* mantém o ✓ amarelo, se quiser */
+}
+
+
+/* Rodapé */
+body.high-contrast footer {
+    background-color: #000 !important;
+    border-top: 2px solid #ff0 !important;
+}
+
+body.high-contrast .footer-content,
+body.high-contrast .footer-section {
+    background-color: #000 !important;
+    color: #ff0 !important;
+}
+
+body.high-contrast .footer-section h3 {
+    color: #ff0 !important;
+}
+
+body.high-contrast .footer-section p,
+body.high-contrast .footer-section a {
+    color: #ccc !important;
+}
+
+body.high-contrast .footer-section a:hover {
+    color: #fff !important;
+}
+
+body.high-contrast .social-links a {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+body.high-contrast .social-links a:hover {
+    background-color: #ff0 !important;
+    color: #000 !important;
+}
+
+/* Botões de acessibilidade */
+body.high-contrast .accessibility-btn {
+    background-color: #000 !important;
+    color: #ff0 !important;
+    border: 2px solid #ff0 !important;
+}
+
+body.high-contrast .accessibility-btn:hover {
+    background-color: #ff0 !important;
+    color: #000 !important;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .preview-content {
+        flex-direction: column;
+    }
+
+    .download-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+}
